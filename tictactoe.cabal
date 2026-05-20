@@ -13,7 +13,7 @@ maintainer:     Antigravity
 license:        BSD3
 build-type:     Simple
 
-executable tictactoe-exe
+executable tictactoe
   main-is: Main.hs
   other-modules:
       Paths_tictactoe
