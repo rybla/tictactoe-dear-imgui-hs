@@ -1,0 +1,12 @@
+resolver: lts-22.25
+
+packages:
+  - .
+
+extra-deps:
+  - dear-imgui-2.4.0
+
+flags:
+  dear-imgui:
+    sdl: true
+    opengl3: true
